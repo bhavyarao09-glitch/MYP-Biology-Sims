@@ -1,0 +1,159 @@
+BIO SIM STUDIO EXPANSION V1.0 — AUTOMATED TEST REPORT
+69 new investigations. Tests performed 29 December 2026.
+Scope: JavaScript syntax and combinations of model boundaries/defaults, 14 conceptual invariant checks, runtime via simulated DOM/canvas/download APIs, catalogue link existence and counts.
+Actual browser launch was attempted but the installed Chromium executable was missing; full browser rendering, accessibility, GitHub Pages deployment and InThinking embedding were not verified. Model coefficients are illustrative; this is not scientific validation against experimental data. Existing 22 files copied unchanged.
+
+PASS living-things syntax and model boundary checks
+PASS dichotomous-key syntax and model boundary checks
+PASS adaptations syntax and model boundary checks
+PASS germination syntax and model boundary checks
+PASS plant-growth syntax and model boundary checks
+PASS pollination syntax and model boundary checks
+PASS food-web syntax and model boundary checks
+PASS energy-transfer syntax and model boundary checks
+PASS digestion syntax and model boundary checks
+PASS nutrition syntax and model boundary checks
+PASS exercise-heart syntax and model boundary checks
+PASS breathing syntax and model boundary checks
+PASS microbial-growth syntax and model boundary checks
+PASS disease-spread syntax and model boundary checks
+PASS decomposition syntax and model boundary checks
+PASS plant-competition syntax and model boundary checks
+PASS quadrat syntax and model boundary checks
+PASS transect syntax and model boundary checks
+PASS tropisms syntax and model boundary checks
+PASS reaction-time syntax and model boundary checks
+PASS surface-volume syntax and model boundary checks
+PASS active-transport syntax and model boundary checks
+PASS beetroot-permeability syntax and model boundary checks
+PASS mitosis syntax and model boundary checks
+PASS meiosis syntax and model boundary checks
+PASS dna-extraction syntax and model boundary checks
+PASS dna-replication syntax and model boundary checks
+PASS translation syntax and model boundary checks
+PASS dna-mutations syntax and model boundary checks
+PASS gel-electrophoresis syntax and model boundary checks
+PASS spirometry syntax and model boundary checks
+PASS alveolar-exchange syntax and model boundary checks
+PASS circulation syntax and model boundary checks
+PASS blood-flow syntax and model boundary checks
+PASS nephron syntax and model boundary checks
+PASS adh syntax and model boundary checks
+PASS glucose-regulation syntax and model boundary checks
+PASS thermoregulation syntax and model boundary checks
+PASS neuron syntax and model boundary checks
+PASS synapse syntax and model boundary checks
+PASS reflex-arc syntax and model boundary checks
+PASS immune-response syntax and model boundary checks
+PASS vaccination syntax and model boundary checks
+PASS antibiotic-resistance syntax and model boundary checks
+PASS drug-synapse syntax and model boundary checks
+PASS dihybrid syntax and model boundary checks
+PASS pedigree syntax and model boundary checks
+PASS abo syntax and model boundary checks
+PASS sex-linked syntax and model boundary checks
+PASS natural-selection syntax and model boundary checks
+PASS genetic-drift syntax and model boundary checks
+PASS bottleneck syntax and model boundary checks
+PASS speciation syntax and model boundary checks
+PASS transpiration syntax and model boundary checks
+PASS stomatal-density syntax and model boundary checks
+PASS xylem syntax and model boundary checks
+PASS mineral-deficiency syntax and model boundary checks
+PASS pigment-chromatography syntax and model boundary checks
+PASS auxin syntax and model boundary checks
+PASS mark-recapture syntax and model boundary checks
+PASS diversity-index syntax and model boundary checks
+PASS succession syntax and model boundary checks
+PASS eutrophication syntax and model boundary checks
+PASS biomagnification syntax and model boundary checks
+PASS carbon-cycle syntax and model boundary checks
+PASS nitrogen-cycle syntax and model boundary checks
+PASS invasive-species syntax and model boundary checks
+PASS ocean-acidification syntax and model boundary checks
+PASS fragmentation syntax and model boundary checks
+PASS surface area and penetration
+PASS germination requires water and oxygen
+PASS energy conservation trophic levels
+PASS ABO IAIB × ii yields A or B not AB/O
+PASS DNA complementary bases
+PASS Transcription and translation
+PASS Cardiac output units
+PASS Thermoregulation feedback
+PASS Vaccination coverage reduces model transmission
+PASS No selection changes no deterministic allele frequency
+PASS Simpson diversity 1-D zero for one species
+PASS Carbon flux balance
+PASS No nutrient addition no residual nitrogen
+PASS Poiseuille flow radius fourth power
+PASS living-things DOM runtime via simulated browser APIs
+PASS dichotomous-key DOM runtime via simulated browser APIs
+PASS adaptations DOM runtime via simulated browser APIs
+PASS germination DOM runtime via simulated browser APIs
+PASS plant-growth DOM runtime via simulated browser APIs
+PASS pollination DOM runtime via simulated browser APIs
+PASS food-web DOM runtime via simulated browser APIs
+PASS energy-transfer DOM runtime via simulated browser APIs
+PASS digestion DOM runtime via simulated browser APIs
+PASS nutrition DOM runtime via simulated browser APIs
+PASS exercise-heart DOM runtime via simulated browser APIs
+PASS breathing DOM runtime via simulated browser APIs
+PASS microbial-growth DOM runtime via simulated browser APIs
+PASS disease-spread DOM runtime via simulated browser APIs
+PASS decomposition DOM runtime via simulated browser APIs
+PASS plant-competition DOM runtime via simulated browser APIs
+PASS quadrat DOM runtime via simulated browser APIs
+PASS transect DOM runtime via simulated browser APIs
+PASS tropisms DOM runtime via simulated browser APIs
+PASS reaction-time DOM runtime via simulated browser APIs
+PASS surface-volume DOM runtime via simulated browser APIs
+PASS active-transport DOM runtime via simulated browser APIs
+PASS beetroot-permeability DOM runtime via simulated browser APIs
+PASS mitosis DOM runtime via simulated browser APIs
+PASS meiosis DOM runtime via simulated browser APIs
+PASS dna-extraction DOM runtime via simulated browser APIs
+PASS dna-replication DOM runtime via simulated browser APIs
+PASS translation DOM runtime via simulated browser APIs
+PASS dna-mutations DOM runtime via simulated browser APIs
+PASS gel-electrophoresis DOM runtime via simulated browser APIs
+PASS spirometry DOM runtime via simulated browser APIs
+PASS alveolar-exchange DOM runtime via simulated browser APIs
+PASS circulation DOM runtime via simulated browser APIs
+PASS blood-flow DOM runtime via simulated browser APIs
+PASS nephron DOM runtime via simulated browser APIs
+PASS adh DOM runtime via simulated browser APIs
+PASS glucose-regulation DOM runtime via simulated browser APIs
+PASS thermoregulation DOM runtime via simulated browser APIs
+PASS neuron DOM runtime via simulated browser APIs
+PASS synapse DOM runtime via simulated browser APIs
+PASS reflex-arc DOM runtime via simulated browser APIs
+PASS immune-response DOM runtime via simulated browser APIs
+PASS vaccination DOM runtime via simulated browser APIs
+PASS antibiotic-resistance DOM runtime via simulated browser APIs
+PASS drug-synapse DOM runtime via simulated browser APIs
+PASS dihybrid DOM runtime via simulated browser APIs
+PASS pedigree DOM runtime via simulated browser APIs
+PASS abo DOM runtime via simulated browser APIs
+PASS sex-linked DOM runtime via simulated browser APIs
+PASS natural-selection DOM runtime via simulated browser APIs
+PASS genetic-drift DOM runtime via simulated browser APIs
+PASS bottleneck DOM runtime via simulated browser APIs
+PASS speciation DOM runtime via simulated browser APIs
+PASS transpiration DOM runtime via simulated browser APIs
+PASS stomatal-density DOM runtime via simulated browser APIs
+PASS xylem DOM runtime via simulated browser APIs
+PASS mineral-deficiency DOM runtime via simulated browser APIs
+PASS pigment-chromatography DOM runtime via simulated browser APIs
+PASS auxin DOM runtime via simulated browser APIs
+PASS mark-recapture DOM runtime via simulated browser APIs
+PASS diversity-index DOM runtime via simulated browser APIs
+PASS succession DOM runtime via simulated browser APIs
+PASS eutrophication DOM runtime via simulated browser APIs
+PASS biomagnification DOM runtime via simulated browser APIs
+PASS carbon-cycle DOM runtime via simulated browser APIs
+PASS nitrogen-cycle DOM runtime via simulated browser APIs
+PASS invasive-species DOM runtime via simulated browser APIs
+PASS ocean-acidification DOM runtime via simulated browser APIs
+PASS fragmentation DOM runtime via simulated browser APIs
+PASS catalogue files and all 91 links
+Failures: 0
